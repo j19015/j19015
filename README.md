@@ -129,12 +129,12 @@
 ### 📝 Latest Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [【ブログ改善】AI に毎朝ブログを点検してもらって、1週間で Issue→PR を12本回した話](https://kt-tech.blog/blogs/blog-improvement-ai-issue-pr-week1)
 - [【Herdr】スマホアプリから Mac に入る — Tailscale の ACL と sshd を絞ってからつなぐ](https://kt-tech.blog/blogs/herdr-mobile-tailscale-ssh)
 - [【Notion】インテグレーションを読み取り用と書き込み用に分けたら、空の Secret で同期が成功していた](https://kt-tech.blog/blogs/notion-integration-read-write-split)
 - [【Cloudflare】外から Notion API の枠を使い切られないように、画像URLに署名を付けて WAF でレート制限した](https://kt-tech.blog/blogs/notion-api-quota-signed-url-waf)
 - [【Notion】読了時間と「本文の更新日」を CI で Notion に書き戻すようにした](https://kt-tech.blog/blogs/notion-ci-reading-time-writeback)
 - [【1Password】.env.local をやめて op run で秘密情報を渡すようにした](https://kt-tech.blog/blogs/env-local-to-1password)
-- [【Cloudflare】D1 と Turnstile で記事に「参考になった」ボタンを付けてみた](https://kt-tech.blog/blogs/reactions-d1-turnstile)
 <!-- BLOG-POST-LIST:END -->
 
 <sub>RSS から毎日自動更新 · <a href="https://qiita.com/takakou">Qiita</a> にも書いています</sub>
