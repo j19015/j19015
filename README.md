@@ -169,6 +169,7 @@ Claude Code を業務・個人開発の両方で常用。skill / subagent の設
 
 <div align="center">
 
+[![Claude Certified Developer - Foundations](https://img.shields.io/badge/Claude%20Certified%20Developer%20--%20Foundations-Anthropic%20%C2%B7%202026-9333EA?style=for-the-badge&labelColor=181717)](https://www.credly.com/badges/6da048d9-ac1e-4dfa-906a-94dc92a66de1/public_url)
 ![Registered Scrum Master](https://img.shields.io/badge/Registered%20Scrum%20Master%E2%84%A2-Scrum%20Inc.%20%C2%B7%202026-9333EA?style=for-the-badge&labelColor=181717)
 ![応用情報技術者試験](https://img.shields.io/badge/応用情報技術者-2021-9333EA?style=for-the-badge&labelColor=181717)
 ![基本情報技術者試験](https://img.shields.io/badge/基本情報技術者-2017-9333EA?style=for-the-badge&labelColor=181717)
