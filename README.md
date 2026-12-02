@@ -1,6 +1,7 @@
-<div align="center">
-  <img width="100%" alt="Koki / 高橋幸希 — Full Stack Engineer × AI Agents" src="https://capsule-render.vercel.app/api?type=waving&color=0:4C1D95,50:9333EA,100:C084FC&height=200&section=header&text=Koki%20%2F%20%E9%AB%98%E6%A9%8B%E5%B9%B8%E5%B8%8C&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Engineer%20%C3%97%20AI%20Agents&descAlignY=58&descSize=18" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+  <img width="100%" alt="Koki Takahashi / 高橋幸希 — Full Stack Engineer, React / TypeScript × LLM · RAG · AI Agents" src="assets/hero-light.svg" />
+</picture>
 
 <p align="center">
   <samp>
@@ -10,8 +11,6 @@
     <a href="https://x.com/tech_koki">X</a> ·
     <a href="https://www.linkedin.com/in/koki-takahashi-b48742303">LinkedIn</a>
   </samp>
-  <br/>
-  <sub>📍 静岡県浜松市 · フルリモート · 実務 3 年〜</sub>
 </p>
 
 <br/>
@@ -162,13 +161,10 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=j19015&hide_border=true&background=00000000&stroke=9333EA&ring=9333EA&fire=C084FC&currStreakLabel=C084FC&currStreakNum=F0F6FC&sideNums=F0F6FC&sideLabels=8B949E&dates=8B949E" />
-    <img width="100%" alt="GitHub Streak" src="https://streak-stats.demolab.com?user=j19015&hide_border=true&background=00000000&stroke=9333EA&ring=9333EA&fire=9333EA&currStreakLabel=9333EA&currStreakNum=1F2328&sideNums=1F2328&sideLabels=57606A&dates=57606A" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=j19015&hide_border=true&background=00000000&stroke=5BB5A6&ring=5BB5A6&fire=9AD9CB&currStreakLabel=9AD9CB&currStreakNum=F0F6FC&sideNums=F0F6FC&sideLabels=8B949E&dates=8B949E" />
+    <img width="100%" alt="GitHub Streak" src="https://streak-stats.demolab.com?user=j19015&hide_border=true&background=00000000&stroke=5BB5A6&ring=5BB5A6&fire=5BB5A6&currStreakLabel=5BB5A6&currStreakNum=1F2328&sideNums=1F2328&sideLabels=57606A&dates=57606A" />
   </picture>
 </p>
 
 </details>
 
-<br/>
-
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:C084FC,50:9333EA,100:4C1D95&height=110&section=footer" />
