@@ -83,9 +83,7 @@
 
 | 期間 | 所属 | 担当 | 主なスタック |
 |:---|:---|:---|:---|
-| **2026.07 –** | **KDDIアジャイル開発センター**<br/>正社員 | フルスタック<br/>技術面のリード | `React` `TypeScript` `FastAPI` `MongoDB` |
-| **2025.12 –** | **株式会社A**<br/>業務委託 | フルスタック<br/>生成 AI / AWS | `Next.js` `FastAPI` `OpenSearch` `Terraform` |
-| **2025.01 –** | **株式会社H**<br/>業務委託 | フルスタック<br/>生成 AI / Azure | `Next.js` `FastAPI` `Azure OpenAI` `AutoGen` |
+| **2026.07 –** | **KDDIアジャイル開発センター**<br/>正社員 | フルスタック | `React` `TypeScript` `FastAPI` `MongoDB` |
 | 2023.04 – 2026.06 | **株式会社ブイキューブ**<br/>正社員 | QA → Backend → Frontend | `React` `Nx` `AWS CDK` `Agora SDK` |
 
 <details>
