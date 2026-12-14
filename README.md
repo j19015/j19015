@@ -129,12 +129,12 @@
 ### 📝 Latest Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [【Cloudflare】猫ブログの画像が遅かったので、R2 を米国東部から APAC に移した](https://kt-tech.blog/blogs/uchinoko-day-r2-apac-pinterest)
 - [Pages から Workers に移したので、README の構成図を描き直した](https://kt-tech.blog/blogs/stack-diagram-redraw-after-workers)
 - [【実装】herdr app の mod をエージェントに書かせる — 公式ガイドの頼み方とギャラリーの使い方](https://kt-tech.blog/blogs/herdr-app-mod-by-agent)
 - [【設計】一度やめた Cloudflare Workers に、もう一度ブログを移した](https://kt-tech.blog/blogs/cloudflare-pages-to-workers-again)
 - [【ブログ改善】AI に毎朝ブログを点検してもらって、1週間で Issue→PR を12本回した話](https://kt-tech.blog/blogs/blog-improvement-ai-issue-pr-week1)
 - [【Herdr】スマホアプリから Mac に入る — Tailscale の ACL と sshd を絞ってからつなぐ](https://kt-tech.blog/blogs/herdr-mobile-tailscale-ssh)
-- [【Notion】インテグレーションを読み取り用と書き込み用に分けたら、空の Secret で同期が成功していた](https://kt-tech.blog/blogs/notion-integration-read-write-split)
 <!-- BLOG-POST-LIST:END -->
 
 <sub>RSS から毎日自動更新 · <a href="https://qiita.com/takakou">Qiita</a> にも書いています</sub>
