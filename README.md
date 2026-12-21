@@ -129,12 +129,12 @@
 ### 📝 Latest Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [【ブログ改善】毎朝のブログ改善を AI に任せた3週間。Issue 82件・PR 70本で何が変わったか](https://kt-tech.blog/blogs/blog-improvement-ai-3weeks)
 - [【LGTMKit 開発記 #1】LGTM 画像サービスを Claude と 1 日で公開した。全体像と、似たサービスとの違い](https://kt-tech.blog/blogs/lgtmkit-dev-01-overview)
 - [【LGTMKit 開発記 #2】Cloudflare だけで作る構成と、Openverse の 429](https://kt-tech.blog/blogs/lgtmkit-dev-02-cloudflare-stack)
 - [【LGTMKit 開発記 #3】GitHub ログインと Workers AI で、誰でも投稿できるようにする](https://kt-tech.blog/blogs/lgtmkit-dev-03-upload-and-moderation)
 - [【LGTMKit 開発記 #4】GitHub のコメント欄に LGTM ボタンを出す Chrome 拡張](https://kt-tech.blog/blogs/lgtmkit-dev-04-chrome-extension)
 - [【LGTMKit 開発記 #5】AI のレビューにも LGTM 画像を。MCP サーバーと API](https://kt-tech.blog/blogs/lgtmkit-dev-05-mcp-and-api)
-- [【LGTMKit 開発記 #6】無料枠で回す。キャッシュと D1 の読み取り行数](https://kt-tech.blog/blogs/lgtmkit-dev-06-free-tier)
 <!-- BLOG-POST-LIST:END -->
 
 <sub>RSS から毎日自動更新 · <a href="https://qiita.com/takakou">Qiita</a> にも書いています</sub>
