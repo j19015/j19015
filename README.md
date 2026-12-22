@@ -129,7 +129,7 @@
 ### 📝 Latest Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [【ブログ改善】毎朝のブログ改善を AI に任せた3週間。Issue 82件・PR 70本で何が変わったか](https://kt-tech.blog/blogs/blog-improvement-ai-3weeks)
+- [【ブログ改善】AI に毎朝任せた3週間で Issue 82件・PR 70本](https://kt-tech.blog/blogs/blog-improvement-ai-3weeks)
 - [【LGTMKit 開発記 #1】LGTM 画像サービスを Claude と 1 日で公開した。全体像と、似たサービスとの違い](https://kt-tech.blog/blogs/lgtmkit-dev-01-overview)
 - [【LGTMKit 開発記 #2】Cloudflare だけで作る構成と、Openverse の 429](https://kt-tech.blog/blogs/lgtmkit-dev-02-cloudflare-stack)
 - [【LGTMKit 開発記 #3】GitHub ログインと Workers AI で、誰でも投稿できるようにする](https://kt-tech.blog/blogs/lgtmkit-dev-03-upload-and-moderation)
