@@ -118,10 +118,11 @@
 
 ### 🎨 Selected Work
 
+- **[pawlulu](https://pawlulu.app)** — 犬と猫だけの写真共有アプリ。招待制の β 版を公開中
+- **[lgtmkit](https://lgtmkit.com)** — PR に貼る LGTM 画像をクリック 1 回でコピー。Chrome 拡張・MCP サーバー・GitHub Action からも使える<sub>（[OSS](https://github.com/j19015/lgtmkit)）</sub>
 - **[kt-tech.blog](https://kt-tech.blog)** — Notion を CMS にした技術ブログ。SVG 図解と OGP の自動生成も自作
 - **[anoni.space](https://anoni.space)** — 知人と共同運営中の AI プロダクト
 - **[react-vite-template](https://github.com/j19015/react-vite-template)** — SPA 立ち上げ用の自分用テンプレート
-- **[lgtm-generator](https://github.com/j19015/lgtm-generator)** — LGTM 画像をブラウザだけで生成
 
 </td>
 <td valign="top" width="50%">
